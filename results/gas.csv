@@ -1,0 +1,4 @@
+bits,puzzle_bytes,commit_gas,reveal_gas,fake_reveal
+1024,572,104616,81212,revert
+2048,956,113846,81212,revert
+3072,1340,123172,81212,revert

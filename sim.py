@@ -1,7 +1,8 @@
 import argparse
 import hashlib
 import json
-from dataclasses import dataclass
+import secrets
+from dataclasses import dataclass, field
 
 from rsw import create_puzzle, solve_puzzle
 
@@ -14,6 +15,7 @@ class Swap:
     side: str
     amount: int
     limit: int
+    salt: str = field(default_factory=lambda: secrets.token_hex(32))
 
 
 class Pool:
